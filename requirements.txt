@@ -1,0 +1,9 @@
+pydantic
+pydantic-ai
+ollama
+asyncio
+aiohttp
+pandas
+langchain-openai
+langchain
+langchain-community
